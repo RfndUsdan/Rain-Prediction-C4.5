@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prediksi Hujan Metode C4.5</title>
+    
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    
+    <link rel="icon" type="image/png" href="{{ url_for('static', filename='asset/logo1.png') }}">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.7.0/fonts/remixicon.css" rel="stylesheet" />
+</head>
+<body>
+
+    <header>
+        <div class="judul">
+            <h1>Weather Prediction</h1>
+            <img src="{{ url_for('static', filename='asset/logo.png') }}" alt="Logo Weather Prediction" />
+        </div>
+
+        <ul class="menu">
+            <li><a href="{{ url_for('landing_page') }}">Home</a></li> 
+            
+            <li><a href="{{ url_for('prediction_page') }}">Prediction</a></li>
+            
+            <li><a href="#Footer">About Us</a></li>
+        </ul>
+    </header>
+
+    <div class="container">
+        <h1>Prediksi Cuaca (C4.5)</h1>
+        <form id="weatherForm">
+            <label>Suhu (°C):</label>
+            <input type="number" step="0.01" id="temperature" placeholder="Contoh: 23.7" required>
+
+            <label>Kelembaban (%):</label>
+            <input type="number" step="0.01" id="humidity" placeholder="Contoh: 89.5" required>
+
+            <label>Kecepatan Angin (km/h):</label>
+            <input type="number" step="0.01" id="wind_speed" placeholder="Contoh: 7.3" required>
+
+            <label>Tutupan Awan (%):</label>
+            <input type="number" step="0.01" id="cloud_cover" placeholder="Contoh: 50.5" required>
+
+            <label>Tekanan Udara (hPa):</label>
+            <input type="number" step="0.01" id="pressure" placeholder="Contoh: 1032.3" required>
+
+            <div class="button-group">
+                <button type="submit" class="btn-predict">Prediksi</button>
+                <button type="button" id="resetBtn" class="btn-reset">Ulangi Prediksi</button>
+            </div>
+        </form>
+
+        <div id="result" class="result-box" style="display: none;">
+            <h3>Hasil Prediksi: <span id="predictionText"></span></h3>
+        </div>
+    </div>
+
+    <footer class="footer" id="Footer">
+        <div class="footer-container">
+            <div class="footer-col">
+                <h2>WeatherPrediction</h2>
+                <p>
+                    Aplikasi prediksi cuaca berbasis AI menggunakan metode C4.5
+                    untuk membantu menentukan kondisi cuaca secara real-time.
+                </p>
+            </div>
+
+            <div class="footer-col">
+                <h3>Menu</h3>
+                <ul>
+                    <li><a href="{{ url_for('landing_page') }}">Home</a></li>
+                    <li><a href="{{ url_for('prediction_page') }}">Prediction</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h3>Information</h3>
+                <ul>
+                    <li><a href="#">About</a></li>
+                    <li><a href="#">Team</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h3>Sosial Media</h3>
+                <div class="social-icons">
+                    <i class="ri-whatsapp-fill"></i>
+                    <i class="ri-facebook-circle-fill"></i>
+                    <i class="ri-instagram-fill"></i>
+                    <i class="ri-tiktok-fill"></i>
+                </div>
+            </div>
+        </div>
+
+        <hr />
+        <div class="footer-bottom">
+            <p>&copy; 2025 WeatherPrediction — All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="{{ url_for('static', filename='script.js') }}
+    "></script>
+</body>
+</html>
