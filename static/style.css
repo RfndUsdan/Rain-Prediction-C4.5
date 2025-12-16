@@ -84,14 +84,13 @@ header img {
     color: #0084ff;
 }
 
-/* CONTAINER STYLE */
 .container {
     background: white;
     padding: 2rem;
     border-radius: 10px;
     box-shadow: 0 4px 15px rgba(0,0,0,0.1);
     width: 700px;
-    margin: 0 auto 2rem; /* ini yang bikin container di tengah */
+    margin: 45px auto 2rem; 
 }
 
 

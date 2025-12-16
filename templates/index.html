@@ -36,19 +36,19 @@
         <h1>Prediksi Cuaca (C4.5)</h1>
         <form id="weatherForm">
             <label>Suhu (°C):</label>
-            <input type="number" step="0.01" id="temperature" placeholder="Contoh: 23.7" required>
+            <input type="number" step="0.01" id="temperature" placeholder="Contoh: 23.7" required min="0" max="60"><br>
 
             <label>Kelembaban (%):</label>
-            <input type="number" step="0.01" id="humidity" placeholder="Contoh: 89.5" required>
+            <input type="number" step="0.01" id="humidity" placeholder="Contoh: 89.5" required min="0" max="100"><br>
 
             <label>Kecepatan Angin (km/h):</label>
-            <input type="number" step="0.01" id="wind_speed" placeholder="Contoh: 7.3" required>
+            <input type="number" step="0.01" id="wind_speed" placeholder="Contoh: 7.3" required min="0" max="200"><br>
 
             <label>Tutupan Awan (%):</label>
-            <input type="number" step="0.01" id="cloud_cover" placeholder="Contoh: 50.5" required>
+            <input type="number" step="0.01" id="cloud_cover" placeholder="Contoh: 50.5" required min="0" max="100"><br>
 
             <label>Tekanan Udara (hPa):</label>
-            <input type="number" step="0.01" id="pressure" placeholder="Contoh: 1032.3" required>
+            <input type="number" step="0.01" id="pressure" placeholder="Contoh: 1032.3" required min="850" max="1100"><br>
 
             <div class="button-group">
                 <button type="submit" class="btn-predict">Prediksi</button>
